@@ -16,12 +16,10 @@
   text-decoration: none;
   color: var(--text-primary-color);
 }
-.viagens .h3 {
-  font-size: 28px;
-  font-weight: var(--title-Weight);
-}
+
 @media screen and (max-width: 768px) {
   .categories-viagens {
+    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
