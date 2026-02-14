@@ -1,3 +1,7 @@
+.categories {
+  margin-bottom: 80px;
+}
+
 .categories-viagens {
   display: flex;
   flex-direction: column;
@@ -16,24 +20,15 @@
   text-decoration: none;
   color: var(--text-primary-color);
 }
-.viagens .h3 {
+.viagens h3 {
   font-size: 28px;
-  font-weight: var(--title-Weight);
+  font-weight: var(--text-weight);
 }
-@media screen and (max-width: 768px) {
+
+@media screen and (min-width: 768px) {
   .categories-viagens {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-  }
-}
-@media screen and (max-width: 1024px) {
-  .categories-viagens {
-    width: 430px;
-  }
-}
-@media screen and (max-width: 1440px) {
-  .categories-viagens {
-    width: 430px;
   }
 }
