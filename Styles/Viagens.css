@@ -1,3 +1,7 @@
+.categories {
+  margin-bottom: 80px;
+}
+
 .categories-viagens {
   display: flex;
   flex-direction: column;
