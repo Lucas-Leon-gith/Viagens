@@ -6,9 +6,7 @@
   margin-top: 24px;
   width: 100%;
 }
-.payments .content-container {
-  display: flex;
-}
+
 .payments .content-container .image-gallery .image.first {
   background: url("../Assets/Bags-japão\ 1.png") no-repeat;
   background-size: cover;
@@ -17,11 +15,11 @@
   background: url("../Assets/Passaports-japão\ 2.png") no-repeat;
   background-size: cover;
 }
-.payments .content-container .content-container .image-gallery .image.thirdy {
+.payments .content-container .image-gallery .image.thirdy.colspan-2 {
   background: url("../Assets/People-\ japão\ 3.png") no-repeat;
   background-size: cover;
 }
-.payments .content-container.image-gallery .image.colspan-2 {
+.payments .content-container .image-gallery .image.thirdy.colspan-2 {
   grid-column: span 2;
 }
 @media screen and (min-width: 768px) {
@@ -33,21 +31,23 @@
     background: url("../Assets/Passaports-tablet-japão\ 2.png") no-repeat;
     background-size: cover;
   }
-  .payments .content-container .image-gallery .image.thirdy {
+  .payments .content-container .image-gallery .image.thirdy.colspan-2 {
     background: url("../Assets/People-tablet-japão\ 3.png") no-repeat;
     background-size: cover;
   }
 }
-@media screen and (min-width: 440px) {
-  .payments.content-container .text-content {
+@media screen and (min-width: 1440px) {
+  .payments .content-container {
+    display: flex;
     justify-content: space-between;
   }
 
-  .payments.content-container .text-content {
+  .payments .content-container .text-content {
     width: 360px;
   }
 
-  .payments .image-gallery {
+  .payments .content-container .image-gallery {
     width: 790px;
+    margin: 0;
   }
 }
