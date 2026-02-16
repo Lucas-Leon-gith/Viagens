@@ -33,7 +33,6 @@ button {
 }
 body {
   font-family: var(--font-family-primary);
-  color: var(--text-primary-color);
 }
 section {
   width: 312px;
@@ -85,6 +84,10 @@ section.hero {
   border-radius: 10px;
   line-height: 64px;
   text-align: center;
+}
+.testimonial-container header {
+  padding: 0 0 20px;
+  background-color: #ffffff;
 }
 
 @media screen and (min-width: 768px) {
